@@ -58,4 +58,6 @@ Changes in each version are in the [release notes](https://osenpa.com/releases).
 
 File Timeline is closed-source. This repository holds its description, pictures and issue tracker, and no source code. The app itself is in the Microsoft Store.
 
+Also by Osenpa: [Folder Rules](https://github.com/Osenpa/folder-rules) moves or renames new files by rules you set. [All 11 apps](https://github.com/Osenpa)
+
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
